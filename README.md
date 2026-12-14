@@ -19,8 +19,7 @@ Dùng thử đủ chức năng trong 7 ngày, sau đó cần key kích hoạt ri
 
 ## Có bản mới thì sao
 
-- **Windows:** app tự báo, bấm **Tải và cài**.
-- **Mac:** app tự báo, bấm **Mở trang tải**, tải file `.dmg` mới rồi kéo vào Applications như lần đầu.
+- **Windows và Mac:** app tự báo, bấm **Tải và cài**. App tải bản mới, đóng lại để cài rồi tự mở lên. Trên Mac, app cần nằm trong thư mục Applications.
 - **Đang dùng bản Mac 0.3.1 trở về trước:** app cũ không tự lên bản mới, cần tải và cài file `.dmg` ở trên. Bản 0.3.1 chỉ dùng được tới hết ngày 31/12/2026.
 
 Những thay đổi của từng bản nằm ở [trang các bản phát hành](https://github.com/buiduylinh/gsoundmeasure-releases/releases).
