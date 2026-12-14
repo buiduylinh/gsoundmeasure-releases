@@ -1,26 +1,26 @@
-# GSound Measure — bộ cài cho Mac
+# GSound Measure: bộ cài cho Windows và Mac
 
-Phần mềm đo âm thanh của Tiến Vinh Audio · G.Sound: hàm truyền 2 kênh, tìm delay, RTA, quang phổ, đồng hồ SPL, đo phòng (RT60, STI).
+Phần mềm đo âm thanh của Tiến Vinh Audio · G.Sound: đáp tuyến và pha, tìm delay, RTA, đồng hồ SPL, đo phòng (RT60, STI), đo trở kháng loa.
 
-## Tải bản mới nhất (0.3.1)
+## Tải bản mới nhất
 
-Xem máy Mac dùng chip gì: bấm biểu tượng quả táo ở góc trên bên trái → **Giới thiệu về máy Mac này** (About This Mac).
+**[Mở trang tải bản mới nhất](https://github.com/buiduylinh/gsoundmeasure-releases/releases/latest)**, kéo xuống mục **Assets** rồi chọn file theo máy:
 
-- Dòng **Chip** ghi Apple M1, M2, M3, M4… → tải bản **Mac chip M**
-- Dòng **Bộ xử lý** (Processor) ghi Intel → tải bản **Mac Intel**
-
-| Máy | Bộ cài |
+| Máy | File cần tải |
 |---|---|
-| Mac chip M | [GSoundMeasure-osx-arm64-Setup.pkg](https://github.com/buiduylinh/gsoundmeasure-releases/releases/download/v0.3.1-osx-arm64/GSoundMeasure-osx-arm64-Setup.pkg) |
-| Mac Intel | [GSoundMeasure-osx-x64-Setup.pkg](https://github.com/buiduylinh/gsoundmeasure-releases/releases/download/v0.3.1-osx-x64/GSoundMeasure-osx-x64-Setup.pkg) |
+| Windows 10 / 11 (64-bit) | `GSoundMeasure-Setup-….exe` |
+| Mac, cả chip M và Intel, macOS 12 trở lên | `GSoundMeasure-…-Mac.dmg` |
 
-Mở file vừa tải, bấm **Tiếp tục** theo từng bước. Lần đầu đo, máy hỏi quyền dùng micro: bấm **Cho phép**.
+**Cài trên Windows:** mở file vừa tải rồi làm theo từng bước.
 
-Đã cài rồi thì không cần tải lại ở đây: có bản mới, app tự báo ở chân trang, bấm vào là cập nhật.
+**Cài trên Mac:** mở file `.dmg`, kéo biểu tượng GSound Measure vào thư mục **Applications**. Lần đầu đo, máy hỏi quyền dùng micro: bấm **Cho phép**.
 
-## Có gì trong bản 0.3.1
+Dùng thử đủ chức năng trong 7 ngày, sau đó cần key kích hoạt riêng cho từng máy.
 
-- Sửa lỗi: sau khi cập nhật, macOS có thể không còn nhận ra chữ ký của app. Từ bản này cập nhật xong app vẫn được macOS công nhận.
-- Đo phòng: không còn báo nhầm "tiếng động lọt vào đuôi vang" trên đồ thị toàn dải.
+## Có bản mới thì sao
 
-Bản dùng thử, dùng được tới hết ngày 31/12/2026.
+- **Windows:** app tự báo, bấm **Tải và cài**.
+- **Mac:** app tự báo, bấm **Mở trang tải**, tải file `.dmg` mới rồi kéo vào Applications như lần đầu.
+- **Đang dùng bản Mac 0.3.1 trở về trước:** app cũ không tự lên bản mới, cần tải và cài file `.dmg` ở trên. Bản 0.3.1 chỉ dùng được tới hết ngày 31/12/2026.
+
+Những thay đổi của từng bản nằm ở [trang các bản phát hành](https://github.com/buiduylinh/gsoundmeasure-releases/releases).
